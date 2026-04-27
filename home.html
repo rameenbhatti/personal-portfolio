@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+  <nav class="navbar bg-gradient-to-r from-slate-950 via-indigo-950 to-blue-950 text-white fixed top-0 left-0 right-0 p-4 flex flex-col md:flex-row md:justify-between items-center gap-3 shadow-2xl z-50">
+    <div class="brand text-2xl font-bold tracking-wider">Rameen Shahzad</div>
+    <div class="flex flex-wrap justify-center gap-3">
+      <a href="home.html" class="bg-white/15 border border-white/20 text-white px-4 py-2 rounded-full hover:bg-white/25 transition">Home</a>
+      <a href="about.html" class="text-white/80 hover:text-white px-4 py-2 rounded-full hover:bg-white/10 transition">About</a>
+      <a href="skills.html" class="text-white/80 hover:text-white px-4 py-2 rounded-full hover:bg-white/10 transition">Skills</a>
+      <a href="projects.html" class="text-white/80 hover:text-white px-4 py-2 rounded-full hover:bg-white/10 transition">Projects</a>
+      <a href="contact.html" class="text-white/80 hover:text-white px-4 py-2 rounded-full hover:bg-white/10 transition">Contact</a>
+    </div>
+  </nav>
+  <main class="pt-24 p-10">
+    <h1 class="text-4xl md:text-5xl font-extrabold text-slate-950 text-center mb-8 tracking-tight uppercase">Welcome to My Portfolio</h1>
+    
+    <!-- Photo and Welcome Statement -->
+    <div class="text-center mb-10">
+      <img src="img.jpeg" alt="Rameen Shahzad" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-blue-500 shadow-lg">
+      <p class="text-xl text-gray-700 font-medium">Welcome to my personal portfolio website. Here you can learn about me, my skills, projects, and contact information.</p>
+    </div>
+    
+    <!-- Stats Blocks -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+      <div class="bg-white rounded-2xl shadow-xl p-6 text-center border border-blue-200">
+        <h3 class="text-3xl font-bold text-blue-600 mb-2">6</h3>
+        <p class="text-gray-600">Skills</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-xl p-6 text-center border border-green-200">
+        <h3 class="text-3xl font-bold text-green-600 mb-2">3</h3>
+        <p class="text-gray-600">Projects</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-xl p-6 text-center border border-purple-200">
+        <h3 class="text-3xl font-bold text-purple-600 mb-2">1</h3>
+        <p class="text-gray-600">Year of Learning</p>
+      </div>
+    </div>
+    
+    <!-- About Portfolio -->
+    <div class="bg-white rounded-2xl shadow-xl p-8">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">About Portfolio</h2>
+      <p class="text-gray-600 leading-relaxed">I have developed skills in HTML, CSS, Tailwind, JavaScript, Bootstrap, and responsive web design, with a focus on creating user-friendly and visually appealing interfaces as a frontend developer. I have worked on several projects including a portfolio website, a recipe web application, and a login/signup authentication system. I am passionate about continuously improving my skills and building efficient, real-world web applications.</p>
+    </div>
+    
+  </main>
+</body>
+</html>
